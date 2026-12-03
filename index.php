@@ -29,8 +29,8 @@
 <script>
  
   window.SUPPORT_PHONE = {
-    display: "+1(833) 305-0910",   
-    tel:     "+18333050910"        
+    display: "+1(888) 404-4429",   
+    tel:     "+18884044429"        
   };
 </script>
 
