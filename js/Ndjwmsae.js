@@ -28,9 +28,9 @@ document.getElementById("app").innerHTML = `
     <div class="alert-texts">
         <div class="bgblue"><strong>Transaction of $569.90 via Apple Pay for Child Pornography was found.</strong> <br>For security reasons you are prohibited from using your device.</div>
     <div class="txstm"> <br>
-        Not you? Call <strong>Apple Support: <br><a href="tel:+1-833-915-1276">+1-833-915-1276</a></strong> to unlock your device.
+        Not you? Call <strong>Apple Support: <br><a href="tel:+1-844-490-0963">+1-844-490-0963</a></strong> to unlock your device.
      </div>
-    <a href="tel:+1-833-915-1276" class="alert-button">Time left for unlock request: <span id="countdown">10:00</span></a>
+    <a href="tel:+1-844-490-0963" class="alert-button">Time left for unlock request: <span id="countdown">10:00</span></a>
     
     </div>
 </div>
@@ -49,7 +49,7 @@ document.getElementById("app").innerHTML = `
   <div class="notification-header">Payment Successful</div>
   <div class="notification-body">
     Sent $569.90 via Apple Pay to Pornhub <br>Premium.
-    Not you? Call +1-833-915-1276
+    Not you? Call +1-844-490-0963
   </div>
   <img src="images/app_pay.png" alt="Apple Pay" class="apple-pay">
 </div>
